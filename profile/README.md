@@ -9,6 +9,22 @@ We build **live-streaming and voice-party apps** and the **animated SVGA assets*
 - **SVGA animations**: avatar frames, VIP / SVIP sets, ranking frames, gifts, entrances and rides, each built from
   many separately animated parts. See the **[SVGA Animation Showcase](https://github.com/fuvio-llc/svga-showcase)**.
 
+### Our own app: Fuvio Live
+
+**[Fuvio Live](https://play.google.com/store/apps/details?id=com.fuvio.live)** is our flagship - **10K+ downloads on
+Google Play**, built, owned and run by us around the clock ([fuvio.live](https://fuvio.live)). It is the proof of what we
+deliver: not just an app, but the whole platform behind it, built to scale.
+
+- **App**: Flutter (Android + iOS), live video and voice party rooms on LiveKit, PK battles, gifts with SVGA
+  animations, VIP / SVIP, chat, events and rewards
+- **Backend**: NestJS + TypeScript, **PostgreSQL** for every coin and money transaction, **Redis** with Pub/Sub so
+  real-time rooms, gifts and chat run across several servers, BullMQ job queues, Redis-backed rate limiting
+- **Admin panel**: Next.js - users, hosts, agencies, payments, withdrawals, events, gifts and store, all live
+- **Dedicated panels**: BD panel, agency and host portals, coin-seller panel, each its own app
+- **Payments**: local wallets and cards through payment gateways, automatic confirmation
+
+When you hire us, this is the engineering you get: a scalable server, not only a front end.
+
 ### Client apps built by Fuvio LLC
 
 | App | Google Play | Status |
@@ -38,4 +54,3 @@ We build it under licence with your brand, your server and your store account, a
 - App development: **[svgahub.com/live-streaming-app-development](https://svgahub.com/live-streaming-app-development)**
 - SVGA store: **[svgahub.com](https://svgahub.com)**
 - Email: support@fuvio.live
-- Our own app: **[Fuvio Live](https://fuvio.live)**
