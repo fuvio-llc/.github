@@ -9,11 +9,10 @@ We build **live-streaming and voice-party apps** and the **animated SVGA assets*
 - **SVGA animations**: avatar frames, VIP / SVIP sets, ranking frames, gifts, entrances and rides, each built from
   many separately animated parts. See the **[SVGA Animation Showcase](https://github.com/fuvio-llc/svga-showcase)**.
 
-### Apps built by Fuvio LLC (on Google Play)
+### Client apps built by Fuvio LLC
 
 | App | Google Play | Status |
 |---|---|---|
-| **Fuvio Live** | [com.fuvio.live](https://play.google.com/store/apps/details?id=com.fuvio.live) | Live - our own app ([fuvio.live](https://fuvio.live)) |
 | **Themes Live** | [com.themesapp.live](https://play.google.com/store/apps/details?id=com.themesapp.live) | Live |
 | **Mello Live** | [com.rtlive.app](https://play.google.com/store/apps/details?id=com.rtlive.app) | Live |
 | **Zaviro Live** | [com.zaviro.live](https://play.google.com/store/apps/details?id=com.zaviro.live) | Live - published from the client's own developer account |
@@ -39,3 +38,4 @@ We build it under licence with your brand, your server and your store account, a
 - App development: **[svgahub.com/live-streaming-app-development](https://svgahub.com/live-streaming-app-development)**
 - SVGA store: **[svgahub.com](https://svgahub.com)**
 - Email: support@fuvio.live
+- Our own app: **[Fuvio Live](https://fuvio.live)**
