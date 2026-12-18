@@ -15,7 +15,7 @@ We build **live-streaming and voice-party apps** and the **animated SVGA assets*
 Google Play**, built, owned and run by us around the clock ([fuvio.live](https://fuvio.live)). It is the proof of what we
 deliver: not just an app, but the whole platform behind it, built to scale.
 
-- **App**: Flutter (Android + iOS), live video and voice party rooms on LiveKit, PK battles, gifts with SVGA
+- **App**: Flutter, live video and voice party rooms on LiveKit, PK battles, gifts with SVGA
   animations, VIP / SVIP, chat, events and rewards
 - **Backend**: NestJS + TypeScript, **PostgreSQL** for every coin and money transaction, **Redis** with Pub/Sub so
   real-time rooms, gifts and chat run across several servers, BullMQ job queues, Redis-backed rate limiting
