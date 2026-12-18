@@ -48,6 +48,19 @@ carries our ownership and licence notice and our contact there.
   prefers.
 - **Licensed and supported**: every app ships under a licence with your brand, and we stay with you after launch.
 
+### Our journey
+
+- **January 2026** - we started coding Fuvio Live: one backend, one admin panel, one database and a simple Flutter app.
+- **2026, every week since** - the same app grew into a full platform: real-time rooms that scale across servers,
+  queues, dedicated BD, agency, host and coin-seller panels, events, VIP / SVIP, and thousands of users on Google Play.
+- **We used to buy our SVGA animations.** Now we make our own - VIP / SVIP sets, avatar frames, ranking frames, gifts
+  with sound, rides - and sell them to other live apps.
+- **November 2026** - we opened [SVGAHub](https://svgahub.com): in about six weeks it grew to **1,950+ files and
+  90 packs**, with new pieces added every week and custom orders delivered for live apps around the world.
+
+Nothing here is a template. Every step was built, tested on real users and improved - and that is what we bring to
+your app.
+
 ### Want your own live-streaming app?
 
 We build it under licence with your brand, your server and your store account, and support it after launch.
