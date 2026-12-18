@@ -31,20 +31,22 @@ When you hire us, this is the engineering you get: a scalable server, not only a
 |---|---|---|
 | **Themes Live** | [com.themesapp.live](https://play.google.com/store/apps/details?id=com.themesapp.live) | Live |
 | **Mello Live** | [com.rtlive.app](https://play.google.com/store/apps/details?id=com.rtlive.app) | Live |
-| **Zaviro Live** | [com.zaviro.live](https://play.google.com/store/apps/details?id=com.zaviro.live) | Live - published from the client's own developer account |
-| **Miva Live** | Not on Google Play yet | In Google Play review |
+| **Zaviro Live** | [com.zaviro.live](https://play.google.com/store/apps/details?id=com.zaviro.live) | Live |
+| **Miva Live** | - | Coming soon |
 
-More apps from our developer account: **[Fuvio Limited on Google Play](https://play.google.com/store/apps/dev?id=7853378630317424412)**
+**Verify it yourself:** open any of these apps and go to **About Us** (or **Settings > About Us**). Every app we build
+carries our ownership and licence notice and our contact there.
 
-**How to check it is ours:** every app we build carries an **About** screen that says *"built by Fuvio LLC"*, states
-the licence, and gives our contact (admin@fuvio.live, WhatsApp +1 347 670 0318). An app moved to its owner's own Play account keeps our
-WhatsApp contact on that page. Open the app's About page, or see:
+### How we build
 
-<p>
-  <img src="proof/themes-live-about.jpg" alt="Themes Live About screen: built by Fuvio LLC" width="260">
-  &nbsp;
-  <img src="proof/mello-live-about.jpg" alt="Mello Live About screen: built by Fuvio LLC" width="260">
-</p>
+- **Real engineering, not template or generated slop**: hand-written, production code, reviewed and tested on real
+  users every day in our own app.
+- **Built to scale from day one**: nobody publishes an app dreaming of ten users. Our servers start small and grow
+  with you - from 100 users to a million - by adding servers, not by rebuilding the app: real-time rooms, gifts and
+  chat stay in sync across every server, money moves through a transactional database, and heavy work runs in queues.
+- **Any stack you need**: we have shipped apps on more than one backend stack and can build in the one your team
+  prefers.
+- **Licensed and supported**: every app ships under a licence with your brand, and we stay with you after launch.
 
 ### Want your own live-streaming app?
 
