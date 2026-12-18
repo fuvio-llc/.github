@@ -9,18 +9,32 @@ We build **live-streaming and voice-party apps** and the **animated SVGA assets*
 - **SVGA animations**: avatar frames, VIP / SVIP sets, ranking frames, gifts, entrances and rides, each built from
   many separately animated parts. See the **[SVGA Animation Showcase](https://github.com/fuvio-llc/svga-showcase)**.
 
-### Apps built by Fuvio LLC
+### Apps built by Fuvio LLC (on Google Play)
 
-| App | Status |
-|---|---|
-| **[Fuvio Live](https://fuvio.live)** | Live |
-| **Themes Live** | Built by Fuvio LLC |
-| **Mello Live** | Built by Fuvio LLC |
-| **Zaviro Live** | Built by Fuvio LLC |
-| **Miva Live** | In store review |
+| App | Google Play | Status |
+|---|---|---|
+| **Fuvio Live** | [com.fuvio.live](https://play.google.com/store/apps/details?id=com.fuvio.live) | Live - our own app ([fuvio.live](https://fuvio.live)) |
+| **Themes Live** | [com.themesapp.live](https://play.google.com/store/apps/details?id=com.themesapp.live) | Live |
+| **Mello Live** | [com.rtlive.app](https://play.google.com/store/apps/details?id=com.rtlive.app) | Live |
+| **Zaviro Live** | [com.zaviro.live](https://play.google.com/store/apps/details?id=com.zaviro.live) | Live |
+| **Miva Live** | - | In Google Play review |
 
-### Links
+More apps from our developer account: **[Fuvio Limited on Google Play](https://play.google.com/store/apps/dev?id=7853378630317424412)**
 
-- SVGA store: **[svgahub.com](https://svgahub.com)**
+**How to check it is ours:** every app we build carries an **About** screen that says *"built by Fuvio LLC"*, states
+the licence, and gives our contact (admin@fuvio.live, WhatsApp +1 347 670 0318). Open the app's About page, or see:
+
+<p>
+  <img src="proof/themes-live-about.jpg" alt="Themes Live About screen: built by Fuvio LLC" width="260">
+  &nbsp;
+  <img src="proof/mello-live-about.jpg" alt="Mello Live About screen: built by Fuvio LLC" width="260">
+</p>
+
+### Want your own live-streaming app?
+
+We build it under licence with your brand, your server and your store account, and support it after launch.
+
+- WhatsApp: **[+1 347 670 0318](https://wa.me/13476700318)**
 - App development: **[svgahub.com/live-streaming-app-development](https://svgahub.com/live-streaming-app-development)**
-- Contact: support@fuvio.live
+- SVGA store: **[svgahub.com](https://svgahub.com)**
+- Email: support@fuvio.live
