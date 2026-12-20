@@ -32,7 +32,7 @@ When you hire us, this is the engineering you get: a scalable server, not only a
 | **Themes Live** | [com.themesapp.live](https://play.google.com/store/apps/details?id=com.themesapp.live) | Live |
 | **Mello Live** | [com.rtlive.app](https://play.google.com/store/apps/details?id=com.rtlive.app) | Live |
 | **Zaviro Live** | [com.zaviro.live](https://play.google.com/store/apps/details?id=com.zaviro.live) | Live |
-| **Miva Live** | - | Coming soon |
+| **Miva Live** | [com.miva.live](https://play.google.com/store/apps/details?id=com.miva.live) | Live |
 
 **Verify it yourself:** open any of these apps and go to **About Us** (or **Settings > About Us**). Every app we build
 carries our ownership and licence notice and our contact there.
