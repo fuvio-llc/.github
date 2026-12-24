@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/fuvio-llc/.github/main/profile/fuvio-logo-on-dark.svg">
+  <img src="https://raw.githubusercontent.com/fuvio-llc/.github/main/profile/fuvio-logo-on-light.svg" alt="Fuvio" width="220">
+</picture>
+
 # Fuvio LLC
 
 We build **live-streaming and voice-party apps** and the **animated SVGA assets** that make them feel alive.
