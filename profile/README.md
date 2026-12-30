@@ -39,7 +39,15 @@ When you hire us, this is the engineering you get: a scalable server, not only a
 | **Zaviro Live** | [com.zaviro.live](https://play.google.com/store/apps/details?id=com.zaviro.live) | Live |
 | **Miva Live** | [com.miva.live](https://play.google.com/store/apps/details?id=com.miva.live) | Live |
 
-**Verify it yourself:** open any of these apps and go to **About Us** (or **Settings > About Us**). Every app we build
+### Upcoming
+
+| App | What it is | Status |
+|---|---|---|
+| **Hepi Party** | Voice party and live streaming app | Coming soon |
+
+More client apps are in work. Each one joins the list above with its store link on the day it goes live.
+
+**Verify it yourself:** open any of the live apps and go to **About Us** (or **Settings > About Us**). Every app we build
 carries our ownership and licence notice and our contact there.
 
 ### How we build
@@ -60,8 +68,8 @@ carries our ownership and licence notice and our contact there.
   queues, dedicated BD, agency, host and coin-seller panels, events, VIP / SVIP, and thousands of users on Google Play.
 - **We used to buy our SVGA animations.** Now we make our own - VIP / SVIP sets, avatar frames, ranking frames, gifts
   with sound, rides - and sell them to other live apps.
-- **November 2026** - we opened [SVGAHub](https://svgahub.com): in about six weeks it grew to **1,950+ files and
-  90 packs**, with new pieces added every week and custom orders delivered for live apps around the world.
+- **November 2026** - we opened [SVGAHub](https://svgahub.com): in under two months it grew to **2,500+ files and
+  50+ packs**, with new pieces added every week and custom orders delivered for live apps around the world.
 
 Nothing here is a template. Every step was built, tested on real users and improved - and that is what we bring to
 your app.
