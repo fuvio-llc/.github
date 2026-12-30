@@ -43,6 +43,7 @@ When you hire us, this is the engineering you get: a scalable server, not only a
 
 | App | What it is | Status |
 |---|---|---|
+| **HOLOHOLO LIVE** | Live streaming app | Coming soon |
 | **Hepi Party** | Voice party and live streaming app | Coming soon |
 
 More client apps are in work. Each one joins the list above with its store link on the day it goes live.
