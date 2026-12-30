@@ -64,19 +64,20 @@ carries our ownership and licence notice and our contact there.
 
 ### Our journey
 
-- **Since 2015** - we have been developing software of many kinds. Fuvio began in 2026; our experience did not. A good
-  part of those years was spent inside live-streaming apps, so we know at first hand what hosts, agencies, coin sellers and
-  viewers expect from one.
-- **January 2026** - we started coding Fuvio Live: one backend, one admin panel, one database and a simple Flutter app.
-- **2026, every week since** - the same app grew into a full platform: real-time rooms that scale across servers,
-  queues, dedicated BD, agency, host and coin-seller panels, events, VIP / SVIP, and thousands of users on Google Play.
-- **We used to buy our SVGA animations.** Now we make our own - VIP / SVIP sets, avatar frames, ranking frames, gifts
-  with sound, rides - and sell them to other live apps.
-- **November 2026** - we opened [SVGAHub](https://svgahub.com): in under two months it grew to **2,500+ files and
-  50+ packs**, with new pieces added every week and custom orders delivered for live apps around the world.
+- **Since 2015** — Our team has built software across several industries. Years of working with live streaming apps
+  taught us what hosts, agencies, coin sellers and viewers need from a platform.
+- **January 2026** — We started building Fuvio Live with a Flutter app, a backend, a database and an admin panel.
+- **Growing Fuvio Live** — Week by week, we added live rooms that run across multiple servers, background job queues,
+  events and VIP and SVIP memberships. We also built dedicated dashboards for hosts, agencies, coin sellers and
+  business development partners. Fuvio Live is available on Google Play and serves thousands of users.
+- **Creating our own animations** — We started out buying SVGA animations for Fuvio Live. Soon we were designing
+  our own VIP and SVIP sets, avatar and ranking frames, animated gifts with sound and entrance rides.
+- **November 2026** — We launched [SVGAHub](https://svgahub.com) so other teams could use our animations in their apps.
+  In under two months, the catalog grew to **2,500+ files and 50+ packs**. We add new designs every week and
+  create custom animations for live streaming apps around the world.
 
-Nothing here is a template. Every step was built, tested on real users and improved - and that is what we bring to
-your app.
+Running Fuvio Live gives us a way to test our work with real users. We bring what we learn from their feedback
+to every app we build for a client.
 
 ### Want your own live-streaming app?
 
