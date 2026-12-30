@@ -64,6 +64,9 @@ carries our ownership and licence notice and our contact there.
 
 ### Our journey
 
+- **Since 2015** - we have been developing software of many kinds. Fuvio began in 2026; our experience did not. A good
+  part of those years was spent inside live-streaming apps, so we know at first hand what hosts, agencies, coin sellers and
+  viewers expect from one.
 - **January 2026** - we started coding Fuvio Live: one backend, one admin panel, one database and a simple Flutter app.
 - **2026, every week since** - the same app grew into a full platform: real-time rooms that scale across servers,
   queues, dedicated BD, agency, host and coin-seller panels, events, VIP / SVIP, and thousands of users on Google Play.
